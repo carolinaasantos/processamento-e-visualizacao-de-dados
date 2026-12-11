@@ -1,5 +1,3 @@
-# processamento-e-visualizacao-de-dados
-
 # 📊 Trabalhos - Disciplina Processamento e Visualização de Dados
 
 Os trabalhos presentes neste repositório foram desenvolvidos durante a disciplina de **Processamento e Visualização de Dados** da Universidade Federal de São Carlos (UFSCar), no semestre 2026.2.
